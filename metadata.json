@@ -1,0 +1,6 @@
+{
+  "name": "PhoneBridge",
+  "description": "Link your phone number to access clipboard, notes, quick dial and SMS launchers, device controls, and a computer web console across your devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PhoneBridge</string>
+    <string name="nav_bridge">Bridge</string>
+    <string name="nav_calls_sms">Calls &amp; SMS</string>
+    <string name="nav_clips_files">Clips &amp; Files</string>
+    <string name="nav_remote">Remote</string>
+    <string name="hero_banner_desc">PhoneBridge linking smartphone and desktop console</string>
+    <string name="phone_number_label">Your Phone Number</string>
+    <string name="phone_number_hint">+1 555 234 5678</string>
+    <string name="device_name_label">Device Name</string>
+    <string name="save_phone_profile">Save Phone Identity</string>
+    <string name="portal_active">Web Console Active</string>
+    <string name="portal_inactive">Web Console Off</string>
+    <string name="remote_connect_title">Access Another Android Phone</string>
+    <string name="error_invalid_phone">Please enter a valid phone number (at least 7 digits).</string>
+</resources>
